@@ -11,7 +11,7 @@
 - 💬 Ask me about **MERN Stack, Python Scripting, Data Science**
 - 👨‍💻 My portfolio: [https://portfolio-fardeen-khan.vercel.app/](https://fardeen-khan.vercel.app/)
 - 📫 Reach me at: **fardeen14122004@gmail.com**
-- 📄 Resume: [View PDF]() <!-- Replace with an actual hosted link -->
+- 📄 Resume: [View PDF](https://drive.google.com/file/d/1Ad2tsxYAj0-v6T2BfUjir5FAoxtIH-yB/view?usp=sharing) <!-- Replace with an actual hosted link -->
 
 ---
 
