@@ -1,51 +1,43 @@
-<h1 align="center">Hi Myself I'm Fardeen Khan</h1>
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=4000&color=00F7FF&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;AI+Project+Builder;Node.js+%7C+React+%7C+MongoDB;Always+Learning+New+Things" />
-</p>
+<div align="center">
 
-<h3 align="center">A Passionate Full-Stack Developer | Python Enthusiast | Data Science Learner</h3>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Fardeen Khan, Software Engineer, Indore, India"></picture>
 
-<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
+<a href="https://fardeen-khan.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" width="200" alt="Portfolio"></picture></a>
+<a href="https://www.linkedin.com/in/fardeen-khan-077661290/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" width="200" alt="LinkedIn"></picture></a>
+<a href="https://leetcode.com/u/Fardeen004/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-leetcode-dark.svg"><img src="assets/btn-leetcode-light.svg" width="200" alt="LeetCode"></picture></a>
+<a href="mailto:fardeen14122004@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" width="200" alt="Email me"></picture></a>
 
-- 🌱 I’m currently learning **Machine Learning Deep Learning Gen AI**
-- 💬 Ask me about **MERN Stack, Python Scripting, Data Science**
-- 👨‍💻 My portfolio: [https://portfolio-fardeen-khan.vercel.app/](https://fardeen-khan.vercel.app/)
-- 📫 Reach me at: **fardeen14122004@gmail.com**
-- 📄 Resume: [View PDF](https://drive.google.com/file/d/1Ad2tsxYAj0-v6T2BfUjir5FAoxtIH-yB/view?usp=sharing) <!-- Replace with an actual hosted link -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg"><img src="assets/terminal-light.svg" width="412" alt="Final-year CS student building web apps from database to interface, learning LLM workflows, RAG and speech AI"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg"><img src="assets/now-light.svg" width="412" alt="Now a Full Stack Developer Intern at Aelyx: voice agents, ERP modules and a lead management system"></picture>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="JavaScript, TypeScript, React, Next.js, Tailwind, Node.js, Express, PostgreSQL, MongoDB, Redis, Python, C++, Docker, Git, REST, CI/CD"></picture>
 
-<h3 align="left">🌐 Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/fardeen-khan-077661290" target="blank"><img align="center" src="https://skillicons.dev/icons?i=linkedin" height="40" /></a>
-<a href="https://leetcode.com/u/fardeen004/" target="blank"><img align="center" src="https://skillicons.dev/icons?i=leetcode" height="40" /></a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg"><img src="assets/journey-light.svg" width="100%" alt="WebExcep 2025, Metafic 2025, Aelyx 2026 to now, B.Tech CSE graduation 2027"></picture>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sih-dark.svg"><img src="assets/sih-light.svg" width="412" alt="Smart India Hackathon 2025 Finalist"></picture>&nbsp;&nbsp;<a href="https://leetcode.com/u/Fardeen004/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/leetcode-dark.svg"><img src="assets/leetcode-light.svg" width="412" alt="430+ LeetCode problems solved"></picture></a>
 
-<h3 align="left">🛠 Languages and Tools:</h3>
-<p align="left">
-<!-- MERN -->
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,js,react,nextjs,nodejs,express,mongodb" height="50" />
-<!-- Python & Data -->
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,matplotlib,pandas" height="50" />
-<!-- Linux -->
-<img src="https://skillicons.dev/icons?i=linux,bash" height="50" />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg"><img src="assets/snake-light.svg" width="100%" alt="A snake eating my GitHub contribution graph"></picture>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="Let us build something useful"></picture>
 
-<h3 align="left">📊 GitHub Stats:</h3>
-<p>
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=fardeennnnnnnnnnkhan&show_icons=true&locale=en&layout=compact&theme=tokyonight" height="150"/>
-<img src="https://github-readme-stats.vercel.app/api?username=fardeennnnnnnnnnkhan&show_icons=true&locale=en&theme=tokyonight" height="150"/>
-</p>
+</div><div align="center">
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Fardeen Khan, Software Engineer, Indore, India"></picture>
 
-<h3 align="left">🔥 Streak Stats:</h3>
-<p>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=fardeennnnnnnnnnkhan&theme=tokyonight" alt="streak stats" />
-</p>
+<a href="https://fardeen-khan.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" width="200" alt="Portfolio"></picture></a>
+<a href="https://www.linkedin.com/in/fardeen-khan-077661290/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" width="200" alt="LinkedIn"></picture></a>
+<a href="https://leetcode.com/u/Fardeen004/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-leetcode-dark.svg"><img src="assets/btn-leetcode-light.svg" width="200" alt="LeetCode"></picture></a>
+<a href="mailto:fardeen14122004@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" width="200" alt="Email me"></picture></a>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg"><img src="assets/terminal-light.svg" width="412" alt="Final-year CS student building web apps from database to interface, learning LLM workflows, RAG and speech AI"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg"><img src="assets/now-light.svg" width="412" alt="Now a Full Stack Developer Intern at Aelyx: voice agents, ERP modules and a lead management system"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="JavaScript, TypeScript, React, Next.js, Tailwind, Node.js, Express, PostgreSQL, MongoDB, Redis, Python, C++, Docker, Git, REST, CI/CD"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg"><img src="assets/journey-light.svg" width="100%" alt="WebExcep 2025, Metafic 2025, Aelyx 2026 to now, B.Tech CSE graduation 2027"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sih-dark.svg"><img src="assets/sih-light.svg" width="412" alt="Smart India Hackathon 2025 Finalist"></picture>&nbsp;&nbsp;<a href="https://leetcode.com/u/Fardeen004/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/leetcode-dark.svg"><img src="assets/leetcode-light.svg" width="412" alt="430+ LeetCode problems solved"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg"><img src="assets/snake-light.svg" width="100%" alt="A snake eating my GitHub contribution graph"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="Let us build something useful"></picture>
+
+</div>
